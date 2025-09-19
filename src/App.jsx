@@ -1,0 +1,17 @@
+import './App.css'
+import Shop from './components/shop'
+import Header from './components/Header'
+import Footer from './components/Footer'
+function App() {
+  return (
+    <>
+
+
+        <Header/>
+        <Shop/>
+        <Footer/>
+    </>
+  )
+}
+
+export default App
